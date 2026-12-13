@@ -1,0 +1,140 @@
+{
+  "totalRecords": 16,
+  "missingReach": 0,
+  "missingCpm": 0,
+  "unverifiedReach": 16,
+  "unverifiedCpm": 16,
+  "unclearLanguages": 1,
+  "possibleDuplicates": 0,
+  "flaggedRecords": [
+    {
+      "publisher": "JioHotstar",
+      "row": "1",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "JioHotstar",
+      "row": "2",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "facebook.com",
+      "row": "3",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "whatsapp.com",
+      "row": "4",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "Netflix",
+      "row": "5",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "bhaskar.com",
+      "row": "6",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "Dainik Bhaskar",
+      "row": "7",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "Zee News",
+      "row": "8",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "ndtv.com",
+      "row": "9",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "ndtv.in",
+      "row": "10",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "NDTV",
+      "row": "11",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "Way2News",
+      "row": "12",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "Way2News - Short News App",
+      "row": "13",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "dailyhunt.in",
+      "row": "14",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification",
+        "Language needs clarification"
+      ]
+    },
+    {
+      "publisher": "Roblox",
+      "row": "15",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    },
+    {
+      "publisher": "sarkariresult.com",
+      "row": "16",
+      "issues": [
+        "Reach needs verification",
+        "CPM needs verification"
+      ]
+    }
+  ]
+}
